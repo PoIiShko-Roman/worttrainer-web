@@ -1,2 +1,4 @@
-# worttrainer-web
-WortTrainer A1–A2 — static browser application
+# WortTrainer A1–A2
+Static browser application. No server, personal progress or project source is stored in this repository.
+
+Dictionary reference data: WikDict by Karl Bartel (https://www.wikdict.com/page/about), Wiktionary contributors (https://www.wiktionary.org/) via DBnary (https://kaiko.getalp.org/). Where reused, the adapted dictionary portions retain CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); translations and forms have been selected, normalized, checked and organized for practice. No license to unrelated original application code is granted here. Goethe exam vocabulary lists were used for level orientation and cross-checking, not as the published original lists or exercises; this is an independent trainer, not endorsed by Goethe-Institut. Audio is synthetic; Piper Kerstin source dataset is CC0 (https://github.com/rhasspy/dataset-voice-kerstin). React and ReactDOM (MIT), @noble/hashes (MIT) are bundled dependencies. The interface contains no added notices or controls.
