@@ -1,0 +1,1 @@
+import{t as e}from"./index-B0AG3ZFr.js";async function t(t,n){return await(await e()).request(t,n)}export{t};
